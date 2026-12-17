@@ -333,7 +333,7 @@ The positions are in decreasing order."
 	   (dolist (pos pstns)
 	     (goto-char (1+ pos))
 	     (when (memq (char-after) '(?, ?.))
-	       (call-interactively 'transpose-chars)))
+	       (transpose-chars 1)))
 	   (buffer-string))))
     rt))
 
